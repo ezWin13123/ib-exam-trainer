@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тренажёр к комиссии по ИБ — 4 блока, 22 билета</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="homeBtn" role="button" tabindex="0">
+        <span class="brand-badge">ИБ</span>
+        <div>
+          <div class="brand-title">Зачёт по ИБ — Тренажёр</div>
+          <div class="brand-sub">Теория ИБ и методология защиты информации · 22 темы</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-ghost btn-sm" id="mistakesBtn" title="Повторить вопросы с ошибками">
+          Ошибки <span class="pill pill-red" id="mistakesCount">0</span>
+        </button>
+        <button class="btn btn-ghost btn-sm" id="ticketSimBtn">🎲 Тянуть билет</button>
+        <button class="btn btn-primary btn-sm" id="fullExamBtn">Экзамен (все 4 блока)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="app"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Прогресс сохраняется автоматически в браузере</span>
+      <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;">
+        <button class="link-btn" id="exportProgressBtn">Сохранить код (ПК ↔ телефон)</button>
+        <button class="link-btn" id="importProgressBtn">Загрузить код</button>
+        <button class="link-btn" id="resetProgressBtn">Сбросить прогресс</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data-blocks-1-2.js"></script>
+  <script src="data-blocks-3-4.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
